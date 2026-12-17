@@ -1,4 +1,4 @@
-# FindIt
+# CampusConnect
 
 ## Run on Windows
 
